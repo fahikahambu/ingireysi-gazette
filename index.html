@@ -68,6 +68,7 @@ dd{margin:0;overflow-wrap:anywhere}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}
 .foot a{font-weight:600;white-space:nowrap}
 .kind{font-size:13px;font-weight:600;color:var(--lagoon)}
+.today-h{grid-column:1/-1;margin:18px 0 0;font-size:22px}.today-h:first-child{margin-top:0}.lead{grid-column:1/-1;margin:0;color:var(--mute)}
 .empty{padding:40px 0;color:var(--mute);text-align:center}
 footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 @media(max-width:600px){dl{grid-template-columns:4.6em 1fr}.rings{width:220px;height:220px;right:-70px}}
@@ -92,7 +93,7 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
   </div>
 </header>
 <nav class="tabs" aria-label="Sections"><div class="wrap">
-  <a href="#jobs">Jobs</a><a href="#study">Study &amp; training</a><a href="#notices">Other notices</a>
+  <a href="#today">Dhuvahuge Update</a><a href="#jobs">Jobs</a><a href="#study">Study &amp; training</a><a href="#notices">Other notices</a>
 </div></nav>
 <main class="band"><div class="wrap">
   <div class="tools">
@@ -116,7 +117,7 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const TZ='Indian/Maldives';
 const fmt=(iso,time)=>{if(!iso)return'';const d=new Date(iso);return d.toLocaleString('en-GB',Object.assign({timeZone:TZ,day:'numeric',month:'short',year:'numeric'},time?{hour:'numeric',minute:'2-digit',hour12:true}:{}))};
-let data=null,tab='jobs';
+let data=null,tab='today';
 const daysLeft=iso=>iso?(new Date(iso)-Date.now())/864e5:Infinity;
 const badge=iso=>{if(!iso)return'';const d=daysLeft(iso);if(d<0)return'<span class="badge shut">Closed</span>';if(d<=3){const h=Math.max(1,Math.round(d*24));return`<span class="badge soon">${d<1?`Closes in ${h} h`:`Closes in ${Math.ceil(d)} days`}</span>`}return`<span class="badge">${Math.ceil(d)} days left</span>`};
 const link=(id,g)=>`https://www.gazette.gov.mv/${g?'gazette':'iulaan'}/${encodeURIComponent(id)}`;
@@ -148,13 +149,13 @@ const row=(k,v)=>v?`<dt>${k}</dt><dd>${v}</dd>`:'';
 function detail(id){
   let x,sec;for(const k of['jobs','study','notices']){x=(data[k]||[]).find(i=>i.id===id);if(x){sec=k;break}}
   if(!x)return'<p class="empty">This notice is no longer listed. <a href="#jobs">Back to jobs</a></p>';
-  const names={jobs:'Jobs',study:'Study & training',notices:'Other notices'};
+  const names={today:'Dhuvahuge Update',jobs:'Jobs',study:'Study & training',notices:'Other notices'};
   const pay=sec==='jobs'?`<b>${esc(x.pay)}</b>${x.payTotal?`<span class="tot">Total ≈ ${esc(x.payTotal)}</span>`:''}${x.payExtra?`<small>${esc(x.payExtra)}</small>`:''}`:'';
   const dl=sec==='jobs'?row('Position',esc(x.title))+row('Where',`${esc(x.employer)}<span class="sub">${esc(x.place)}</span>`)+row('Posts',x.posts?esc(x.posts):'')+row('Pay',`<span class="pay">${pay}</span>`)+row('Type',esc(x.terms))+row('Needs',esc(x.needs))+row('Deadline',esc(fmt(x.deadline,1)))+row('Apply',esc(x.apply))+row('Posted',esc(fmt(x.posted)))
     :sec==='study'?row('From',esc(x.by))+row('Who',esc(x.who))+row('Covers',esc(x.funding))+row('Deadline',esc(fmt(x.deadline,1)))+row('Apply',esc(x.apply))
     :row('Type',esc(x.kind))+row('From',esc(x.office))+row('Date',esc(fmt(x.date)))+row('Until',x.deadline?esc(fmt(x.deadline,1)):'');
   const more=(x.more||[]).length?`<h3>More details</h3><ul>${x.more.map(m=>`<li>${esc(m)}</li>`).join('')}</ul>`:'';
-  return`<article class="detail"><a class="back" href="#${sec}">← ${names[sec]}</a>${badge(x.deadline)}<h2>${esc(x.title)}</h2><dl>${dl}</dl>${more}
+  return`<article class="detail"><a class="back" href="#${tab}">← ${names[tab]}</a>${badge(x.deadline)}<h2>${esc(x.title)}</h2><dl>${dl}</dl>${more}
 <a class="btn" href="${link(x.url||x.id,x.gazette)}">Open original notice ↗</a><p class="note">This is an automatic English translation. Check names, amounts and dates on the original notice before you apply.</p></article>`;
 }
 const words=o=>Object.values(o).join(' ').toLowerCase();
@@ -164,6 +165,17 @@ function render(){
   $('.tools').hidden=inDetail;
   if(inDetail){$('#list').className='';$('#list').innerHTML=detail(h.slice(2));scrollTo(0,$('nav.tabs').offsetTop);return}
   $('#list').className='list';
+  if(tab==='today'){
+    $('.tools').hidden=true;
+    for(const a of document.querySelectorAll('nav.tabs a'))a.hash==='#today'?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+    const dv=data.dhuvahuge||{},set=new Set(dv.ids||[]);
+    const pick=k=>(data[k]||[]).filter(x=>set.has(x.id)).sort((a,b)=>(a.deadline?new Date(a.deadline):8.64e15)-(b.deadline?new Date(b.deadline):8.64e15));
+    const j=pick('jobs'),st=pick('study'),n=pick('notices');
+    const sec=(t,arr,f)=>arr.length?`<h2 class="today-h">${t} (${arr.length})</h2>`+arr.map(f).join(''):'';
+    $('#list').innerHTML=`<p class="lead">New on the Gazette for ${esc(fmt(dv.date))}: ${j.length} jobs, ${st.length} study offers, ${n.length} other notices. Tap any card for full details.</p>`+
+      ((j.length+st.length+n.length)?sec('New jobs',j,jobCard)+sec('New study &amp; training',st,studyCard)+sec('Other new notices',n,noticeCard):'<p class="empty">Nothing new this morning. Check the Jobs tab for everything still open.</p>');
+    return;
+  }
   for(const a of document.querySelectorAll('nav.tabs a'))a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
   $('#area').hidden=tab!=='jobs';
   [...$('#sort').options].forEach(o=>{o.hidden=(o.value==='pay'&&tab!=='jobs')});
@@ -176,7 +188,7 @@ function render(){
   const card=tab==='jobs'?jobCard:tab==='study'?studyCard:noticeCard;
   $('#list').innerHTML=items.length?items.map(card).join(''):'<p class="empty">Nothing matches. Try another search or tick “Show closed”.</p>';
 }
-function setTab(){const h=location.hash.slice(1);if(['jobs','study','notices'].includes(h))tab=h;else if(!h.startsWith('n-'))tab='jobs';render()}
+function setTab(){const h=location.hash.slice(1);if(['today','jobs','study','notices'].includes(h))tab=h;else if(!h.startsWith('n-'))tab='today';render()}
 fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   data=d;
   const open=a=>(a||[]).filter(x=>!x.deadline||daysLeft(x.deadline)>=0).length;
