@@ -1,0 +1,16 @@
+{
+  "name": "Ingireysi Gazette",
+  "short_name": "Ingireysi",
+  "description": "Unofficial English translation of jobs, study opportunities and public notices from the Maldives Government Gazette.",
+  "start_url": "./#today",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06324a",
+  "theme_color": "#06324a",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
