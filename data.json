@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:58:40+05:00",
+ "updated": "2026-12-05T07:50:30+05:00",
  "jobs": [
   {
    "id": "424185",
@@ -4468,27 +4468,100 @@
  ],
  "notices": [
   {
-   "id": "424630",
+   "id": "424656",
    "kind": "Job result",
-   "title": "Judicial Administration Assistant: applicant score sheet (A2)",
-   "office": "Bodufolhudhoo Magistrate Court (AA.)",
-   "date": "2026-12-03",
-   "deadline": "2026-12-08T00:00:00+05:00"
+   "title": "Applicant score sheet for a job post",
+   "office": "Molhadhoo Magistrate Court (HA.)",
+   "date": "2026-12-04",
+   "deadline": "2026-12-08T14:00:00+05:00"
   },
   {
-   "id": "424600",
-   "kind": "Job result",
-   "title": "Senior Specialist Registrar / Consultant (General Practice): score sheet (A2)",
-   "office": "Hulhumalé Hospital",
-   "date": "2026-12-03",
-   "deadline": "2026-12-07T13:00:00+05:00"
+   "id": "424655",
+   "kind": "Tender",
+   "title": "Supplier wanted for paint for Jalaluddin School",
+   "office": "Jalaluddin School",
+   "date": "2026-12-04",
+   "deadline": "2026-12-14T14:00:00+05:00"
   },
   {
-   "id": "424595",
+   "id": "424654",
    "kind": "Job result",
-   "title": "Medical Officer: score sheet (A2)",
-   "office": "Addu Equatorial Hospital",
+   "title": "Associate Council Officer: screening results",
+   "office": "Ungoofaaru Council (R.)",
+   "date": "2026-12-04",
+   "deadline": "2026-12-08T14:00:00+05:00"
+  },
+  {
+   "id": "424653",
+   "kind": "Public notice",
+   "title": "\"Masresh 2026\" team competition for Fishermen's Day (10 Dec)",
+   "office": "Vandhoo Council (Th.)",
+   "date": "2026-12-04",
+   "deadline": "2026-12-09T14:00:00+05:00",
+   "more": [
+    "Held Thursday 10 December 2026 for Fishermen's Day",
+    "Entry form: forms.gle/jzg2tAa9yRzBdWJE9, hand in at the council office",
+    "Rules in a PDF linked from the notice",
+    "Call 6780041"
+   ]
+  },
+  {
+   "id": "424652",
+   "kind": "Tender",
+   "title": "Landscaping contractor to beautify and develop the Meedhoo harbour area",
+   "office": "Meedhoo Council (Dh.)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-27T13:00:00+05:00"
+  },
+  {
+   "id": "424651",
+   "kind": "Job result",
+   "title": "Applicant score sheet (A2) for a job post",
+   "office": "Kudarikilu Council (B.)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-07T22:00:00+05:00"
+  },
+  {
+   "id": "424648",
+   "kind": "Job result",
+   "title": "AVSEC Trainee (Gan International Airport): applicant score sheet (A2)",
+   "office": "Aviation and Port Security Command",
+   "date": "2026-12-03",
+   "deadline": "2026-12-08T14:00:00+05:00"
+  },
+  {
+   "id": "424647",
+   "kind": "Job result",
+   "title": "Associate Council Officer (x2) and IT Technician: screening sheets",
+   "office": "Gemanafushi Council (GA.)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-07T12:00:00+05:00",
+   "more": [
+    "Four separate sheets: notices 424647, 424646, 424645 (Associate Council Officer) and 424644 (IT Technician)"
+   ]
+  },
+  {
+   "id": "424643",
+   "kind": "Public notice",
+   "title": "Procurement information disclosure",
+   "office": "Fiyoaree Council (GDh.)",
    "date": "2026-12-03"
+  },
+  {
+   "id": "424642",
+   "kind": "Public notice",
+   "title": "Lost registry papers for a building and land plot",
+   "office": "Fiyoaree Council (GDh.)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-09T14:00:00+05:00"
+  },
+  {
+   "id": "424641",
+   "kind": "Public notice",
+   "title": "Auction of plants on the south side of Sahara",
+   "office": "Fiyoaree Council (GDh.)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-09T10:00:00+05:00"
   },
   {
    "id": "424640",
@@ -4499,12 +4572,35 @@
    "deadline": "2026-12-06T14:00:00+05:00"
   },
   {
-   "id": "424597",
-   "kind": "Job result",
-   "title": "Assistant Council Executive: screening results",
-   "office": "Maakurathu Council (R.)",
+   "id": "424637",
+   "kind": "Tender",
+   "title": "Renewal of the Microsoft Office 365 licence",
+   "office": "Public Service Media",
    "date": "2026-12-03",
-   "deadline": "2026-12-08T10:00:00+05:00"
+   "deadline": "2026-12-09T14:00:00+05:00"
+  },
+  {
+   "id": "424634",
+   "kind": "Tender",
+   "title": "Expression of interest: agency to recruit foreign workers",
+   "office": "Maldives Industrial Fisheries Company (MIFCO)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-09T13:00:00+05:00"
+  },
+  {
+   "id": "424630",
+   "kind": "Job result",
+   "title": "Judicial Administration Assistant: applicant score sheet (A2)",
+   "office": "Bodufolhudhoo Magistrate Court (AA.)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-08T00:00:00+05:00"
+  },
+  {
+   "id": "424624",
+   "kind": "Public notice",
+   "title": "Tradenet adds more licences, permits and certificates online",
+   "office": "Ministry of Economic Development, Transport and Trade",
+   "date": "2026-12-03"
   },
   {
    "id": "424623",
@@ -4523,12 +4619,20 @@
    "deadline": "2026-12-13T14:00:00+05:00"
   },
   {
-   "id": "424634",
-   "kind": "Tender",
-   "title": "Expression of interest: agency to recruit foreign workers",
-   "office": "Maldives Industrial Fisheries Company (MIFCO)",
+   "id": "424600",
+   "kind": "Job result",
+   "title": "Senior Specialist Registrar / Consultant (General Practice): score sheet (A2)",
+   "office": "Hulhumalé Hospital",
    "date": "2026-12-03",
-   "deadline": "2026-12-09T13:00:00+05:00"
+   "deadline": "2026-12-07T13:00:00+05:00"
+  },
+  {
+   "id": "424597",
+   "kind": "Job result",
+   "title": "Assistant Council Executive: screening results",
+   "office": "Maakurathu Council (R.)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-08T10:00:00+05:00"
   },
   {
    "id": "424596",
@@ -4539,10 +4643,10 @@
    "deadline": "2026-12-14T13:30:00+05:00"
   },
   {
-   "id": "424624",
-   "kind": "Public notice",
-   "title": "Tradenet adds more licences, permits and certificates online",
-   "office": "Ministry of Economic Development, Transport and Trade",
+   "id": "424595",
+   "kind": "Job result",
+   "title": "Medical Officer: score sheet (A2)",
+   "office": "Addu Equatorial Hospital",
    "date": "2026-12-03"
   },
   {
@@ -4566,168 +4670,23 @@
    "title": "Scrap metal businesses in Addu City must register",
    "office": "Addu City Council",
    "date": "2026-12-02"
-  },
-  {
-   "id": "424428",
-   "kind": "Tender",
-   "title": "Sound, lighting and event services for the Chaalu Dhivehi Raajje Award Night (20 Dec)",
-   "office": "Public Service Media",
-   "date": "2026-12-02",
-   "deadline": "2026-12-09T11:00:00+05:00"
-  },
-  {
-   "id": "424417",
-   "kind": "Public notice",
-   "title": "Public consultation on the Mental Health Bill",
-   "office": "People's Majlis Secretariat",
-   "date": "2026-12-02",
-   "deadline": "2026-12-06T14:00:00+05:00",
-   "more": [
-    "The Majlis is asking the public for comments on the Mental Health Bill",
-    "How to send comments is in the notice"
-   ]
-  },
-  {
-   "id": "424416",
-   "kind": "Tender",
-   "title": "Set up a podcast room (soundproofing, furniture, lighting, control desk)",
-   "office": "Ministry of Health",
-   "date": "2026-12-02",
-   "deadline": "2026-12-13T13:00:00+05:00"
-  },
-  {
-   "id": "424415",
-   "kind": "Public notice",
-   "title": "Candidates in the 2026 Bar Council Executive Committee election",
-   "office": "Maldives Bar Council",
-   "date": "2026-12-02"
-  },
-  {
-   "id": "424414",
-   "kind": "Tender",
-   "title": "Recruitment agency to hire and deploy skilled and general labourers",
-   "office": "State Trading Organization (STO)",
-   "date": "2026-12-02",
-   "deadline": "2026-12-10T11:00:00+05:00"
-  },
-  {
-   "id": "424412",
-   "kind": "Public notice",
-   "title": "Public consultation on a bill amending the Courts Act (Law 22/2010)",
-   "office": "People's Majlis Secretariat",
-   "date": "2026-12-02",
-   "deadline": "2026-12-06T12:00:00+05:00"
-  },
-  {
-   "id": "424408",
-   "kind": "Tender",
-   "title": "IT Consultant (software development, integration and support)",
-   "office": "Maldives Post",
-   "date": "2026-12-02",
-   "deadline": "2026-12-13T14:00:00+05:00"
-  },
-  {
-   "id": "424396",
-   "kind": "Public notice",
-   "title": "Judicial Administration Assistant notice cancelled (re-advertised)",
-   "office": "Isdhoo Magistrate Court",
-   "date": "2026-12-02",
-   "more": [
-    "The earlier notice was cancelled; the post was re-advertised the same day (Gazette 424411)",
-    "Maafushi Magistrate Court did the same (424335 cancelled, re-advertised as 424386)"
-   ]
-  },
-  {
-   "id": "424240",
-   "kind": "Job result",
-   "title": "Social Media Coordinator: screening results",
-   "office": "Ministry of Arts, Culture and Heritage",
-   "date": "2026-12-02"
-  },
-  {
-   "id": "424183",
-   "kind": "Job result",
-   "title": "Senior Civil Engineer: revised score sheet (A2)",
-   "office": "Ministry of Infrastructure, Housing and Urban Development",
-   "date": "2026-12-01",
-   "more": [
-    "Revised points sheet for applicants to the Senior Civil Engineer post, ref (IUL)491-CDS5/491/2026/143",
-    "Scores are in the attached PDF on the Gazette"
-   ]
-  },
-  {
-   "id": "424163",
-   "kind": "Tender",
-   "title": "Supplier wanted to prepare and supply items",
-   "office": "Public Service Media",
-   "date": "2026-12-01",
-   "deadline": "2026-12-14T11:00:00+05:00"
-  },
-  {
-   "id": "424158",
-   "kind": "Job result",
-   "title": "Project Implementation Specialist: shortlist score sheet",
-   "office": "Ministry of Arts, Culture & Heritage",
-   "date": "2026-12-01"
   }
  ],
  "dhuvahuge": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "ids": [
-   "424633",
-   "424632",
-   "424631",
-   "424629",
-   "424628",
-   "424625",
-   "424613",
-   "424613-b",
-   "424611",
-   "424604",
-   "424602",
-   "424594",
-   "424592",
-   "424586",
-   "424578",
-   "424577",
-   "424576",
-   "424569",
-   "424569-b",
-   "424569-c",
-   "424569-d",
-   "424569-e",
-   "424569-f",
-   "424569-g",
-   "424559",
-   "424556",
-   "424555",
-   "424534",
-   "424529",
-   "424526",
-   "424522",
-   "424511",
-   "424507",
-   "424506",
-   "424504",
-   "424502",
-   "424493",
-   "424490",
-   "424487",
-   "424484",
-   "424483",
-   "424466",
-   "424464",
-   "424638",
-   "424630",
-   "424600",
-   "424595",
-   "424640",
-   "424597",
-   "424623",
-   "424606",
-   "424634",
-   "424596",
-   "424624"
+   "424656",
+   "424655",
+   "424654",
+   "424653",
+   "424652",
+   "424651",
+   "424648",
+   "424647",
+   "424642",
+   "424641",
+   "424643",
+   "424637"
   ]
  }
 }
