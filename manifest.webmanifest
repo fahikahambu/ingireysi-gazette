@@ -2,7 +2,7 @@
   "name": "Ingireysi Gazette",
   "short_name": "Ingireysi",
   "description": "Unofficial English translation of jobs, study opportunities and public notices from the Maldives Government Gazette.",
-  "start_url": "./#today",
+  "start_url": "./#jobs",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
