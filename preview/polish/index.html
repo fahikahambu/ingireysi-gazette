@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#06324a">
 <meta name="description" content="Jobs, study opportunities and public notices from the Maldives Government Gazette, in English.">
 <link rel="manifest" href="../../manifest.webmanifest">
-<link rel="icon" type="image/svg+xml" href="../../icons/logo.svg">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32.png">
 <link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -119,6 +119,23 @@ dl{row-gap:8px}
 footer a{color:var(--lagoon)}
 @media(max-width:600px){.card{padding:14px 15px}.card h3{font-size:18px}.tools{top:51px}}
 @media(prefers-reduced-motion:reduce){a.card{transition:none}}
+
+/* ---- v2: category colours (Vazeefa teal, Kiyevun violet, Ahenihen amber) ---- */
+:root{--c-jobs:light-dark(#0b7f7b,#3fd0c8);--c-jobs-bg:light-dark(#e3f4f2,#0d3236);--c-study:light-dark(#6a3fc8,#b79cff);--c-study-bg:light-dark(#efe9fc,#251d3d);--c-notices:light-dark(#9a5b00,#f2b350);--c-notices-bg:light-dark(#fbf0dc,#33270f)}
+.cat-jobs{--c:var(--c-jobs);--cbg:var(--c-jobs-bg)}.cat-study{--c:var(--c-study);--cbg:var(--c-study-bg)}.cat-notices{--c:var(--c-notices);--cbg:var(--c-notices-bg)}
+body[data-cat=jobs]{--c:var(--c-jobs)}body[data-cat=study]{--c:var(--c-study)}body[data-cat=notices]{--c:var(--c-notices)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:-2px}
+.cat{font-size:12.5px;font-weight:700;letter-spacing:.02em;padding:3px 10px;border-radius:999px;background:var(--cbg);color:var(--c)}
+.new{font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--ink)}
+.card.cat-jobs,.card.cat-study,.card.cat-notices{border-top:3px solid var(--c)}
+a.card:hover{border-color:var(--c);border-top-color:var(--c)}
+nav.tabs a[data-cat=jobs]{--c:var(--c-jobs)}nav.tabs a[data-cat=study]{--c:var(--c-study)}nav.tabs a[data-cat=notices]{--c:var(--c-notices)}
+nav.tabs a[aria-current=page]{color:var(--c);border-color:var(--c)}
+nav.tabs .wrap{-webkit-mask-image:none;mask-image:none}
+.more,.tot,.kind{color:var(--c,var(--lagoon))}
+.detail .chips{display:inline-flex;margin:4px 8px 0 0;vertical-align:middle}.detail h2{margin-top:12px}.btn{background:var(--c,var(--lagoon))}.back{color:var(--c,var(--lagoon))}
+.tools input[type=checkbox]{accent-color:var(--c,var(--lagoon))}
+:focus-visible{outline-color:var(--c,var(--lagoon))}
 </style>
 </head>
 <body>
@@ -133,7 +150,7 @@ footer a{color:var(--lagoon)}
     <circle cx="100" cy="100" r="24" fill="#bfe9df" opacity=".8"/>
   </svg>
   <div class="wrap">
-    <div class="brand"><img src="../../icons/logo.svg" alt="" width="56" height="56"><h1>Ingireysi Gazette</h1></div>
+    <div class="brand"><img src="logo.svg" alt="" width="56" height="56"><h1>Ingireysi Gazette</h1></div>
     <p>Jobs, study opportunities and public notices from the Maldives Government Gazette, translated into English.</p>
     <div class="unoff">Unofficial translation. Always check the original notice on <a href="https://www.gazette.gov.mv/">gazette.gov.mv</a> before applying.</div>
     <div class="install" id="install" hidden><button type="button" id="installBtn">Install the app</button><span id="installHint"></span></div>
@@ -141,7 +158,7 @@ footer a{color:var(--lagoon)}
   </div>
 </header>
 <nav class="tabs" aria-label="Sections"><div class="wrap">
-  <a href="#today">Dhuvahuge Update</a><a href="#jobs">Jobs</a><a href="#study">Study &amp; training</a><a href="#notices">Other notices</a>
+  <a href="#jobs" data-cat="jobs">Vazeefa</a><a href="#study" data-cat="study">Kiyevun</a><a href="#notices" data-cat="notices">Ahenihen</a>
 </div></nav>
 <main class="band"><div class="wrap">
   <div class="tools">
@@ -165,12 +182,14 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const TZ='Indian/Maldives';
 const fmt=(iso,time)=>{if(!iso)return'';const d=new Date(iso);return d.toLocaleString('en-GB',Object.assign({timeZone:TZ,day:'numeric',month:'short',year:'numeric'},time?{hour:'numeric',minute:'2-digit',hour12:true}:{}))};
-let data=null,tab='today';
+let data=null,tab='jobs',fresh=new Set();
 const daysLeft=iso=>iso?(new Date(iso)-Date.now())/864e5:Infinity;
 const badge=iso=>{if(!iso)return'';const d=daysLeft(iso);if(d<0)return'<span class="badge shut">Closed</span>';if(d<=3){const h=Math.max(1,Math.round(d*24));return`<span class="badge soon">${d<1?`Closes in ${h} h`:`Closes in ${Math.ceil(d)} days`}</span>`}return`<span class="badge">${Math.ceil(d)} days left</span>`};
+const names={jobs:'Vazeefa',study:'Kiyevun',notices:'Ahenihen'};
 const link=(id,g)=>`https://www.gazette.gov.mv/${g?'gazette':'iulaan'}/${encodeURIComponent(id)}`;
-const jobCard=j=>`<a class="card${daysLeft(j.deadline)<0?' closed':''}" href="#n-${esc(j.id)}">
-<div class="top"><h3>${esc(j.title)}</h3>${badge(j.deadline)}</div>
+const chip=(c,id)=>`<div class="chips"><span class="cat cat-${c}">${names[c]}</span>${fresh.has(id)?'<span class="new">New today</span>':''}</div>`;
+const jobCard=j=>`<a class="card cat-jobs${daysLeft(j.deadline)<0?' closed':''}" href="#n-${esc(j.id)}">
+${chip('jobs',j.id)}<div class="top"><h3>${esc(j.title)}</h3>${badge(j.deadline)}</div>
 <dl>
 <dt>Where</dt><dd>${esc(j.employer)}<span class="sub">${esc(j.place)}${j.posts?` · ${esc(j.posts)} post${j.posts>1?'s':''}`:''}</span></dd>
 <dt>Pay</dt><dd class="pay">${esc(j.pay)}${j.payTotal&&j.payTotal!==j.pay?`<span class="tot">Total ≈ ${esc(j.payTotal)}</span>`:''}${j.payExtra?`<small>${esc(j.payExtra)}</small>`:''}</dd>
@@ -180,8 +199,8 @@ ${j.terms?`<dt>Type</dt><dd>${esc(j.terms)}</dd>`:''}
 <dt>Apply</dt><dd>${esc(j.apply)}</dd>
 </dl>
 <div class="foot"><span>Posted ${esc(fmt(j.posted))}</span><span class="more">Full details →</span></div></a>`;
-const studyCard=s=>`<a class="card${daysLeft(s.deadline)<0?' closed':''}" href="#n-${esc(s.id)}">
-<div class="top"><h3>${esc(s.title)}</h3>${badge(s.deadline)}</div>
+const studyCard=s=>`<a class="card cat-study${daysLeft(s.deadline)<0?' closed':''}" href="#n-${esc(s.id)}">
+${chip('study',s.id)}<div class="top"><h3>${esc(s.title)}</h3>${badge(s.deadline)}</div>
 <dl>
 <dt>From</dt><dd>${esc(s.by)}</dd>
 <dt>Who</dt><dd>${esc(s.who)}</dd>
@@ -190,25 +209,25 @@ const studyCard=s=>`<a class="card${daysLeft(s.deadline)<0?' closed':''}" href="
 <dt>Apply</dt><dd>${esc(s.apply)}</dd>
 </dl>
 <div class="foot"><span>Ministry notice</span><span class="more">Full details →</span></div></a>`;
-const noticeCard=n=>`<a class="card${n.deadline&&daysLeft(n.deadline)<0?' closed':''}" href="#n-${esc(n.id)}">
-<div class="top"><div><div class="kind">${esc(n.kind)}</div><h3>${esc(n.title)}</h3></div>${badge(n.deadline)}</div>
+const noticeCard=n=>`<a class="card cat-notices${n.deadline&&daysLeft(n.deadline)<0?' closed':''}" href="#n-${esc(n.id)}">
+${chip('notices',n.id)}<div class="top"><div><div class="kind">${esc(n.kind)}</div><h3>${esc(n.title)}</h3></div>${badge(n.deadline)}</div>
 <div class="foot"><span>${esc(n.office)} · ${esc(fmt(n.date))}${n.deadline?` · until ${esc(fmt(n.deadline,1))}`:''}</span><span class="more">Details →</span></div></a>`;
 const row=(k,v)=>v?`<dt>${k}</dt><dd>${v}</dd>`:'';
 function detail(id){
   let x,sec;for(const k of['jobs','study','notices']){x=(data[k]||[]).find(i=>i.id===id);if(x){sec=k;break}}
-  if(!x)return'<p class="empty">This notice is no longer listed. <a href="#jobs">Back to jobs</a></p>';
-  const names={today:'Dhuvahuge Update',jobs:'Jobs',study:'Study & training',notices:'Other notices'};
+  if(!x)return'<p class="empty">This notice is no longer listed. <a href="#jobs">Back to Vazeefa</a></p>';
   const pay=sec==='jobs'?`<b>${esc(x.pay)}</b>${x.payTotal&&x.payTotal!==x.pay?`<span class="tot">Total ≈ ${esc(x.payTotal)}</span>`:''}${x.payExtra?`<small>${esc(x.payExtra)}</small>`:''}`:'';
   const dl=sec==='jobs'?row('Position',esc(x.title))+row('Where',`${esc(x.employer)}<span class="sub">${esc(x.place)}</span>`)+row('Posts',x.posts?esc(x.posts):'')+row('Pay',`<span class="pay">${pay}</span>`)+row('Type',esc(x.terms))+row('Needs',esc(x.needs))+row('Deadline',esc(fmt(x.deadline,1)))+row('Apply',esc(x.apply))+row('Posted',esc(fmt(x.posted)))
     :sec==='study'?row('From',esc(x.by))+row('Who',esc(x.who))+row('Covers',esc(x.funding))+row('Deadline',esc(fmt(x.deadline,1)))+row('Apply',esc(x.apply))
     :row('Type',esc(x.kind))+row('From',esc(x.office))+row('Date',esc(fmt(x.date)))+row('Until',x.deadline?esc(fmt(x.deadline,1)):'');
   const more=(x.more||[]).length?`<h3>More details</h3><ul>${x.more.map(m=>`<li>${esc(m)}</li>`).join('')}</ul>`:'';
-  return`<article class="detail"><a class="back" href="#${tab}">← ${names[tab]}</a>${badge(x.deadline)}<h2>${esc(x.title)}</h2><dl>${dl}</dl>${more}
+  document.body.dataset.cat=sec;return`<article class="detail"><a class="back" href="#${tab}">← ${names[tab]}</a>${chip(sec,x.id)}${badge(x.deadline)}<h2>${esc(x.title)}</h2><dl>${dl}</dl>${more}
 <a class="btn" href="${link(x.url||x.id,x.gazette)}">Open original notice ↗</a><p class="note">This is an automatic English translation. Check names, amounts and dates on the original notice before you apply.</p></article>`;
 }
 const words=o=>Object.values(o).join(' ').toLowerCase();
 function render(){
   if(!data)return;
+  document.body.dataset.cat=tab;
   const h=location.hash.slice(1),inDetail=h.startsWith('n-');
   $('.tools').hidden=inDetail;
   if(inDetail){$('#list').className='';$('#list').innerHTML=detail(h.slice(2));scrollTo(0,$('nav.tabs').offsetTop);return}
@@ -237,11 +256,11 @@ function render(){
   $('#list').innerHTML=items.length?items.map(card).join(''):'<p class="empty">Nothing matches. Try another search or tick “Show closed”.</p>';
 }
 function showTab(){const a=document.querySelector('nav.tabs a[aria-current=page]');if(a)a.scrollIntoView({block:'nearest',inline:'center'})}
-function setTab(){const h=location.hash.slice(1);if(['today','jobs','study','notices'].includes(h))tab=h;else if(!h.startsWith('n-'))tab='today';render();showTab()}
+function setTab(){const h=location.hash.slice(1);if(['jobs','study','notices'].includes(h))tab=h;else if(!h.startsWith('n-'))tab='jobs';render();showTab()}
 fetch('../../data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
-  data=d;
+  data=d;fresh=new Set((d.dhuvahuge&&d.dhuvahuge.ids)||[]);
   const open=a=>(a||[]).filter(x=>!x.deadline||daysLeft(x.deadline)>=0).length;
-  $('#stats').innerHTML=`<span><b>${open(d.jobs)}</b>jobs open</span><span><b>${open(d.study)}</b>study offers</span><span class="upd">Updated ${esc(fmt(d.updated,1))}</span>`;
+  $('#stats').innerHTML=`<span><b>${open(d.jobs)}</b>vazeefa open</span><span><b>${open(d.study)}</b>kiyevun offers</span><span class="upd">Updated ${esc(fmt(d.updated,1))}</span>`;
   const areas=[...new Set(d.jobs.map(j=>j.area))].sort();
   $('#area').innerHTML='<option value="">All places</option>'+areas.map(a=>`<option>${esc(a)}</option>`).join('');
   setTab();
