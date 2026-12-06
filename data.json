@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-05T07:50:30+05:00",
+ "updated": "2026-12-06T07:50:52+05:00",
  "jobs": [
+  {
+   "id": "424662",
+   "title": "Security Officer (fuel station)",
+   "posts": 1,
+   "employer": "Fuel Supplies Maldives (FSM)",
+   "place": "R. Dhuvaafaru",
+   "area": "Raa",
+   "pay": "MVR 11,000 – 12,000 a month",
+   "payExtra": "Allowances not stated",
+   "payTotal": "MVR 11,000 – 12,000 a month",
+   "payMin": 11000,
+   "terms": "Contract type not stated · Sales and Marketing department",
+   "needs": "At least 2 years' related experience; in good health; able to work long hours",
+   "deadline": "2026-12-07T14:00:00+05:00",
+   "posted": "2026-12-05",
+   "apply": "Online at fsm.mv/careers · call 3331421 / 3331443",
+   "more": [
+    "Duties: keep the site safe and secure, report problems and irregularities, stay at post during duty hours, complete a checklist before each shift, help staff and customers in emergencies",
+    "Employer: Fuel Supplies Maldives (FSM), Sales and Marketing department",
+    "Workplace: FSM Ezeefill station, Dhuvaafaru · Ref FSM-ADV/2026/253",
+    "Documents: education certificate copies, CV, ID card copy, police report dated within the last month",
+    "Also extends the deadline of earlier notice FSM-ADV/2026/252 to 7 Dec 2026",
+    "Contract type, allowances, selection method and interview dates: not stated"
+   ]
+  },
+  {
+   "id": "424662-b",
+   "url": "424662",
+   "title": "Labourer (fuel station)",
+   "posts": 1,
+   "employer": "Fuel Supplies Maldives (FSM)",
+   "place": "R. Dhuvaafaru",
+   "area": "Raa",
+   "pay": "MVR 11,000 – 12,000 a month",
+   "payExtra": "Allowances not stated",
+   "payTotal": "MVR 11,000 – 12,000 a month",
+   "payMin": 11000,
+   "terms": "Contract type not stated · Sales and Marketing department",
+   "needs": "At least 1 year's related experience; in good health; able to work long hours",
+   "deadline": "2026-12-07T14:00:00+05:00",
+   "posted": "2026-12-05",
+   "apply": "Online at fsm.mv/careers · call 3331421 / 3331443",
+   "more": [
+    "Duties: take soundings of the site's fuel tanks, keep the site clean, load oil",
+    "Employer: Fuel Supplies Maldives (FSM), Sales and Marketing department",
+    "Workplace: FSM Ezeefill station, Dhuvaafaru · Ref FSM-ADV/2026/253",
+    "Documents: education certificate copies, CV, ID card copy, police report dated within the last month",
+    "Also extends the deadline of earlier notice FSM-ADV/2026/252 to 7 Dec 2026",
+    "Contract type, allowances, selection method and interview dates: not stated"
+   ]
+  },
+  {
+   "id": "424661",
+   "title": "Legal Counsel (Legal Affairs)",
+   "posts": null,
+   "employer": "Island Aviation Services Limited (Maldivian)",
+   "place": "Malé",
+   "area": "Malé",
+   "pay": "Not stated",
+   "payExtra": "Benefits: health insurance for staff and dependents, rebated tickets on company flights, discounts at selected vendors",
+   "payMin": 0,
+   "terms": "Contract type not stated · IASL corporate headquarters",
+   "needs": "LLB or degree in a relevant field; licensed legal practitioner; at least 2 years' related experience; Maldivians only",
+   "deadline": "2026-12-10T14:00:00+05:00",
+   "posted": "2026-12-05",
+   "apply": "Online at careers.maldivian.aero · call 3331257 / 3331292",
+   "more": [
+    "Duties: advise management on internal governance policies, manage the impact of outside factors, make sure the company follows laws and regulations, represent the company in legal disputes",
+    "Experience in a financial institution, financial services law or the airline industry is an advantage",
+    "Foreign certificates must be accredited by MQA",
+    "Only shortlisted candidates will be contacted; incomplete or inaccurate applications are disqualified",
+    "Number of posts and salary: not stated",
+    "Workplace stated as IASL corporate headquarters (assumed Malé area; check notice)",
+    "Ref IAS/MIS/2026/1923 · notice dated 3 Dec 2026"
+   ]
+  },
   {
    "id": "424185",
    "title": "Sales Assistant (fuel station)",
@@ -4468,6 +4544,25 @@
  ],
  "notices": [
   {
+   "id": "424660",
+   "kind": "Tender",
+   "title": "Vehicle purchase: earlier notice cancelled and re-announced",
+   "office": "Meedhoo Magistrate Court (S. Addu)",
+   "date": "2026-12-05",
+   "deadline": "2026-12-13T13:00:00+05:00",
+   "more": [
+    "Replaces notice 684-A/2026/54 of 2 Dec 2026"
+   ]
+  },
+  {
+   "id": "424659",
+   "kind": "Job result",
+   "title": "Teacher (Art and Design): applicant score sheet (A2)",
+   "office": "Afeefuddeen School",
+   "date": "2026-12-05",
+   "deadline": "2026-12-08T14:00:00+05:00"
+  },
+  {
    "id": "424656",
    "kind": "Job result",
    "title": "Applicant score sheet for a job post",
@@ -4504,6 +4599,22 @@
     "Rules in a PDF linked from the notice",
     "Call 6780041"
    ]
+  },
+  {
+   "id": "424658",
+   "kind": "Tender",
+   "title": "School ferry service for 2027",
+   "office": "M. Atoll Education Centre",
+   "date": "2026-12-03",
+   "deadline": "2026-12-14T11:00:00+05:00"
+  },
+  {
+   "id": "424657",
+   "kind": "Tender",
+   "title": "Security maintenance for 2027",
+   "office": "M. Atoll Education Centre",
+   "date": "2026-12-03",
+   "deadline": "2026-12-14T10:30:00+05:00"
   },
   {
    "id": "424652",
@@ -4641,52 +4752,18 @@
    "office": "Maduvvari Council (M.)",
    "date": "2026-12-03",
    "deadline": "2026-12-14T13:30:00+05:00"
-  },
-  {
-   "id": "424595",
-   "kind": "Job result",
-   "title": "Medical Officer: score sheet (A2)",
-   "office": "Addu Equatorial Hospital",
-   "date": "2026-12-03"
-  },
-  {
-   "id": "424436",
-   "kind": "Job result",
-   "title": "Civil Engineer: applicant score sheet (A2)",
-   "office": "Ministry of Infrastructure, Housing and Urban Development",
-   "date": "2026-12-02"
-  },
-  {
-   "id": "424435",
-   "kind": "Job result",
-   "title": "Applicant score sheet (A2) for a job post",
-   "office": "Maaungoodhoo Health Centre (Sh.)",
-   "date": "2026-12-02",
-   "deadline": "2026-12-07T14:00:00+05:00"
-  },
-  {
-   "id": "424429",
-   "kind": "Public notice",
-   "title": "Scrap metal businesses in Addu City must register",
-   "office": "Addu City Council",
-   "date": "2026-12-02"
   }
  ],
  "dhuvahuge": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "ids": [
-   "424656",
-   "424655",
-   "424654",
-   "424653",
-   "424652",
-   "424651",
-   "424648",
-   "424647",
-   "424642",
-   "424641",
-   "424643",
-   "424637"
+   "424662",
+   "424662-b",
+   "424661",
+   "424660",
+   "424659",
+   "424658",
+   "424657"
   ]
  }
 }
