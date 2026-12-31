@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:39:25+05:00",
+ "updated": "2026-12-31T07:53:05+05:00",
  "jobs": [
   {
    "id": "426509",
@@ -225,77 +225,6 @@
    ]
   },
   {
-   "id": "426264",
-   "title": "Medical Officer",
-   "posts": 1,
-   "employer": "Madaveli Health Centre",
-   "place": "GDh. Madaveli",
-   "area": "Gaafu Dhaalu",
-   "pay": "MVR 18,129 basic + 10,382 post allowance (Rank 7); MVR 20,004 + 11,456 (Rank 8)",
-   "payExtra": "+ MVR 281 (Rank 7) or 310 (Rank 8) attendance allowance per day · overtime, pension",
-   "payTotal": "MVR 28,511–31,460 a month + daily allowance",
-   "payMin": 28511,
-   "terms": "Permanent · Rank 7 or 8",
-   "needs": "MMDC-recognised medical degree + internship; Rank 8 also needs 4 years' experience",
-   "deadline": "2026-12-23T13:00:00+05:00",
-   "posted": "2026-12-16",
-   "apply": "At the health centre or by email (address on notice) · call 6842614",
-   "more": [
-    "Duties: examinations, tests, treatment, counselling, referrals, records, emergency response",
-    "Scoring: basics 25–30%, extra experience 20%, interview + presentation 50%",
-    "Interview: 29 Dec 2026 – 9 Jan 2027 at the health centre or Dr. Abdulsamad Memorial Hospital",
-    "Documents: CSC form, CV, ID, no-objection letter if a civil servant, certificates, experience letters",
-    "Ref (IUL)Q1-868-MHC/2026/11 · job J-384130"
-   ]
-  },
-  {
-   "id": "426263",
-   "title": "Lecturer (Centre for Continuing Education)",
-   "posts": 1,
-   "employer": "Islamic University of Maldives",
-   "place": "Malé",
-   "area": "Malé",
-   "pay": "MVR 17,808 basic + 8,311 post allowance",
-   "payExtra": "+ MVR 225 attendance allowance per day",
-   "payTotal": "MVR 26,119 a month + daily allowance",
-   "payMin": 26119,
-   "terms": "Permanent · Rank 8 · 3-month probation",
-   "needs": "Degree + master's (Level 9) in business, leadership, management, administration or education + 2 years' experience",
-   "deadline": "2026-12-23T23:59:00+05:00",
-   "posted": "2026-12-16",
-   "apply": "Online only: ium.to/lecturer-cce-iul207 · call 1405",
-   "more": [
-    "Duties: design and teach courses, assessments, exams, research, committees, mentoring",
-    "Selection: education, experience, interview/practical, English teaching ability",
-    "Interviews: 24 Dec 2026 – 24 Jan 2027",
-    "Incomplete applications are void",
-    "Ref (IUL)170-HR/170/2026/207"
-   ]
-  },
-  {
-   "id": "426262",
-   "title": "Lecturer (Environmental Science)",
-   "posts": 1,
-   "employer": "Islamic University of Maldives",
-   "place": "Malé",
-   "area": "Malé",
-   "pay": "MVR 17,808 basic + 8,311 post allowance",
-   "payExtra": "+ MVR 225 attendance allowance per day",
-   "payTotal": "MVR 26,119 a month + daily allowance",
-   "payMin": 26119,
-   "terms": "Permanent · Rank 8 · 3-month probation",
-   "needs": "Degree + master's (Level 9) in marine biology, ecology, environmental science or related + 2 years' experience",
-   "deadline": "2026-12-23T23:59:00+05:00",
-   "posted": "2026-12-16",
-   "apply": "Online only: ium.to/lecturer-science-iul209 · call 1405",
-   "more": [
-    "Faculty of Science, main campus",
-    "Duties: teaching, lesson plans, assessment, research, committees",
-    "Interviews: 24 Dec 2026 – 24 Jan 2027",
-    "Ref (IUL)170-HR/170/2026/209"
-   ]
-  },
-  {
    "id": "426228",
    "title": "Council Assistant",
    "posts": 1,
@@ -407,29 +336,6 @@
     "Interview dates printed wrongly on the notice (July–Aug 2026); check with MNU",
     "Ref MNU-HR/2026/290"
    ]
-  },
-  {
-   "posts": 5,
-   "payExtra": "+ prayer allowance (MVR 55 Fajr, 25 each other prayer)",
-   "payTotal": "Not stated (paid by the hour)",
-   "payMin": 0,
-   "more": [
-    "Duties: keep the mosque, ablution areas and grounds clean, open and close the mosque",
-    "Scoring: basic 50, education 5, experience 5, interview 40; need 70",
-    "Interview: 24–30 Dec 2026",
-    "Ref (IUL)300-EC/300/2026/60"
-   ],
-   "id": "425718",
-   "title": "Mosque Assistant (temporary, hourly)",
-   "employer": "Rasgetheemu Council (R.)",
-   "place": "R. Rasgetheemu",
-   "area": "Raa",
-   "pay": "MVR 31.38 an hour + 8.06 allowance an hour",
-   "terms": "Temporary, 2027 · 5 hours a day, covering when the regular assistant is on leave",
-   "needs": "Able to read and write, or 4 years' experience in this work",
-   "deadline": "2026-12-23T14:00:00+05:00",
-   "posted": "2026-12-13",
-   "apply": "Hand in at the council office or email (address on notice) · call 6580068"
   },
   {
    "posts": 1,
@@ -757,47 +663,7 @@
   }
  ],
  "dhuvahuge": {
-  "date": "2026-12-19",
-  "ids": [
-   "426509",
-   "426508",
-   "426507",
-   "426483",
-   "426483-b",
-   "426483-c",
-   "426483-d",
-   "426480",
-   "426478",
-   "426476",
-   "426280",
-   "426272",
-   "426270",
-   "426269",
-   "426267",
-   "426266",
-   "426265",
-   "426264",
-   "426263",
-   "426262",
-   "426228",
-   "426215",
-   "426212",
-   "426206",
-   "426205",
-   "426201",
-   "426195",
-   "426194",
-   "426189",
-   "7615",
-   "7613",
-   "7612",
-   "7611",
-   "426506",
-   "426505",
-   "426504",
-   "426525",
-   "426524",
-   "426188"
-  ]
+  "date": "2026-12-31",
+  "ids": []
  }
 }
